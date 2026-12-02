@@ -1,5 +1,5 @@
-# Total hosts: 1168
-# Last modified: 25 ноября 2026 года
+# Total hosts: 1151
+# Last modified: 2 декабря 2026 года
 193.233.112.67 37signals.com
 159.194.200.33 a-api.anthropic.com
 193.233.112.67 a-cdn.anthropic.com
@@ -137,16 +137,6 @@
 193.233.112.88 avasin.naukri.com
 193.233.112.68 avast.com
 193.233.112.68 avast.ru
-146.75.22.132 avatars.githubusercontent.com
-146.75.22.132 avatars0.githubusercontent.com
-146.75.22.132 avatars1.githubusercontent.com
-146.75.22.132 avatars2.githubusercontent.com
-146.75.22.132 avatars3.githubusercontent.com
-146.75.22.132 avatars4.githubusercontent.com
-146.75.22.132 avatars5.githubusercontent.com
-146.75.22.132 avatars6.githubusercontent.com
-146.75.22.132 avatars7.githubusercontent.com
-146.75.22.132 avatars8.githubusercontent.com
 159.194.200.33 aybest.xyz
 157.240.245.174 b.i.instagram.com
 159.194.200.33 backend.deepl.com
@@ -176,7 +166,6 @@
 193.233.112.68 calendar.notion.com
 193.233.112.88 calendar.notion.so
 159.194.200.33 camelai.com
-146.75.22.132 camo.githubusercontent.com
 159.194.200.33 canva-apps.com
 193.233.112.67 canva.com
 193.233.112.68 canva.dev
@@ -190,6 +179,7 @@
 193.233.112.67 ccs-service.naukri.com
 159.194.200.33 cdn-1.strava.com
 134.0.118.88 cdn.auth0.com
+162.159.135.232 cdn.discordapp.com
 2.27.118.34 cdn.id.supercell.com
 159.194.200.33 cdn.oaistatic.com
 159.194.200.33 cdn.platform.openai.com
@@ -225,7 +215,6 @@
 172.67.190.231 clients4.google.com
 172.67.190.231 clients5.google.com
 172.67.190.231 clients6.google.com
-146.75.22.132 cloud.githubusercontent.com
 193.233.112.88 cm.naukri.com
 193.233.112.88 cms-images.mmst.eu
 193.233.112.88 codeium.com
@@ -392,8 +381,6 @@
 159.194.200.33 geolocation.onetrust.com
 193.233.112.88 gew1-dealer.spotify.com
 193.233.112.67 gew1-spclient.spotify.com
-146.75.22.132 gist.githubusercontent.com
-140.82.121.3 github.com
 159.194.200.33 gql.twitch.tv
 159.194.200.33 graphql.strava.com
 193.233.112.68 grok.com
@@ -417,6 +404,7 @@
 159.194.200.33 id.trimble.com
 159.194.200.33 ikea.com
 162.159.135.232 images-ext-1.discordapp.net
+162.159.135.232 images-ext-2.discordapp.net
 193.233.112.88 images.contentstack.io
 159.194.200.33 images.naukri.com
 193.233.112.88 images.pump.fun
@@ -515,7 +503,6 @@
 193.233.112.67 marketplace.windsurf.com
 2.27.118.34 matchmaking.stumbleguys.com
 162.159.135.232 media.discordapp.net
-146.75.22.132 media.githubusercontent.com
 159.194.200.33 media.naukri.com
 193.233.112.67 mediacdn.naukri.com
 193.233.112.67 mediaexpert.pl
@@ -591,7 +578,6 @@
 193.233.112.67 oaiusercontent.com
 149.154.167.220 oauth.telegram.org
 149.154.167.220 oauth.tg.dev
-146.75.22.132 objects.githubusercontent.com
 193.233.112.68 octanorm.com
 193.233.112.88 octanorm.expo.shop
 159.194.200.33 old-lemmy.fmhy.net
@@ -643,7 +629,6 @@
 193.233.112.68 ppkas.com
 193.233.112.88 pr0gramm.com
 159.194.200.33 preview.reve.art
-146.75.22.132 private-user-images.githubusercontent.com
 193.233.112.68 proactivebackend-pa.googleapis.com
 193.233.112.67 productupdates.naukri.com
 193.233.112.88 profile.broadcom.com
@@ -660,7 +645,6 @@
 193.233.112.67 qoder.com
 193.233.112.88 qualtrics.com
 193.233.112.68 qwant.com
-146.75.22.132 raw.githubusercontent.com
 193.233.112.68 rdxfootmark.naukri.com
 193.233.112.88 recruit.naukri.com
 193.233.112.67 recruiter.naukri.com
@@ -670,7 +654,6 @@
 193.233.112.68 recruiterzone.naukri.com
 159.194.200.33 redlib.fmhy.net
 193.233.112.68 referral.naukri.com
-146.75.22.132 release-assets.githubusercontent.com
 193.233.112.88 remove.bg
 193.233.112.88 repo42.cursor.sh
 193.233.112.88 res.cloudinary.com
