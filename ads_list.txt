@@ -1,6 +1,6 @@
 ! Title: 👍️ NoADS_RU
 ! Last modified: 8 декабря 2026 года
-! Total: 17914
+! Total: 17915
 ! Author: Zalexanninev15
 ! Homepage: https://codeberg.org/Zalexanninev15/NoADS_RU
 ! License: https://codeberg.org/Zalexanninev15/NoADS_RU/src/branch/main/LICENSE
@@ -21620,3 +21620,6 @@ onejailbreak.com##section[class*="plus"]
 onejailbreak.com##div[id^="slot"]
 onejailbreak.com##a[href*="subscribe"]
 onejailbreak.com##div[data-ad-ignore="true"]
+
+! Dec 6, 2026 https://games.gg
+games.gg##.\@container\/promo
