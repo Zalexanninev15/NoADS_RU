@@ -1,5 +1,5 @@
 # Total hosts: 1151
-# Last modified: 8 декабря 2026 года
+# Last modified: 11 декабря 2026 года
 193.233.112.67 37signals.com
 159.194.200.33 a-api.anthropic.com
 193.233.112.67 a-cdn.anthropic.com
