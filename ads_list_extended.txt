@@ -1,5 +1,5 @@
 ! Title: 😎 NoADS_RU Extended
-! Last modified: 11 декабря 2026 года
+! Last modified: 16 декабря 2026 года
 ! Total: 75236
 ! Author: Zalexanninev15
 ! Homepage: https://codeberg.org/Zalexanninev15/NoADS_RU
@@ -10009,6 +10009,8 @@ ozon.ru##div:has(>span:has-text(рейтинг магазина))
 ||wildberries.fr/__internal/banners/
 ||wildberries.ru/stats/
 ||wildberries.ru/webapi/stats/events$redirect-rule=nooptext
+||wildberries.ru/__internal/antibot/api/v1/frontend-analytics
+||wildberries.ru/webapi/api/home/seo
 ||wildberries.ru/visitedgoods
 wildberries.ru##.j-recent-items
 wildberries.ru##.j-recent-items > .recently-watched
@@ -10081,6 +10083,9 @@ wildberries.ru##[class^="profile-premium"]
 wildberries.ru##a[href^="/subscription"]
 wildberries.ru##.lost-benefits
 wildberries.ru##[class^=quizQuality]
+wildberries.ru##[class*=productLineFix]
+wildberries.ru##[class^=productLinePlaceholder]
+wildberries.ru##[class^=stateWrap]
 wildberries.ru##.price-last
 wildberries.ru##.price-old-block
 wildberries.ru##.product-card__sale
@@ -10105,6 +10110,9 @@ wildberries.ru##[class^=Footer_AgeWarning]
 wildberries.ru##.google-play
 wildberries.ru##.app-store
 wildberries.ru##.app-gallery
+||wbbasket.ru/*/apps/qr-apps$image
+||geobasket.ru/*/qr-apps$image
+wildberries.ru##[class^=socialWrap]
 wildberries.ru##.navbar-pc__link:style(color:#000 !important)
 wildberries.ru##.search-catalog__input:style(color:#000 !important)
 wildberries.ru##.lego-background
@@ -28629,7 +28637,6 @@ $removeparam=urrad,domain=u-s-s.jp|belta.co.jp
 ||comply-app.com^$third-party
 ||conscent.in^$third-party
 ||consensu.io^$third-party
-||consensu.org/gdpr/$third-party
 ||consent.dadoslegais.com^
 ||consent.digiapi.com^
 ||consent.dk^$third-party
@@ -28754,7 +28761,6 @@ $removeparam=urrad,domain=u-s-s.jp|belta.co.jp
 ||live.mrf.io/statics/1w/$script,xmlhttprequest
 ||macaron-cookie-data.decms.eu^
 ||messaging.sourcepoint.com^
-||mgr.consensu.org/iframe.html
 ||modeto.com^$third-party
 ||monsido-consent.com^$third-party,domain=~vejdirektoratet.dk
 ||msoft.it/msoftcookiewarn.js
@@ -28788,7 +28794,6 @@ $removeparam=urrad,domain=u-s-s.jp|belta.co.jp
 ||publy.net^$third-party
 ||pubtech.ai^$third-party
 ||q4app.com/widgets/q4.cookiemonster.$script
-||quantcast.mgr.consensu.org^$third-party
 ||recogerconsentimiento.com^$third-party
 ||registroconsensi.it^$third-party
 ||ressource.gdpr-banner.awsmpsa.com^
@@ -28819,7 +28824,6 @@ $removeparam=urrad,domain=u-s-s.jp|belta.co.jp
 ||truyoproductionuscdn.truyo.com^
 ||ucookie.app^$third-party
 ||ucookie.com.tr^$third-party
-||uniconsent.mgr.consensu.org^*.cmp.js$third-party
 ||unpkg.com/cookie-though
 ||usercentrics.eu^$third-party
 ||websitepolicies.io^$third-party
@@ -32008,6 +32012,8 @@ mrbeastjobs.com,swapped.com,umbc.edu##[aria-label="Cookie preferences"]
 kalkulatory.marciniwuc.com##[aria-label="Cookies i prywatność"]
 docs.nats.io,ideal.house##[aria-label="Cookies"]
 khanacademy.org##[aria-label="Notification Banner"]
+brisbanetimes.com.au,smh.com.au,theage.com.au,watoday.com.au##[aria-label="Privacy policy update notice"]
+afr.com,nine.com.au##[aria-label="Privacy policy update"]
 goldenglobes.com,popsugar.com,punchdrink.com,thedodo.com,thrillist.com##[aria-label="Terms of Use/Your Privacy Rights"]
 stocktwits.com##[aria-label="We Care About Your Privacy"]
 itesco.sk,tesco.*##[aria-label="consent-banner"]
@@ -35923,6 +35929,7 @@ ria.com##.c-notifier-container
 blablacar.ru##.cCPiMF
 marchgroup.ru,severstal-avia.ru##.cbar
 afisha.timepad.ru##.ccookie-consent
+7info.ru##.ccp-banner
 chance.ru##.check_cookie
 cardsmobile.ru##.cm-m_c-w
 c-o-k.ru##.cok-cookie
@@ -36114,6 +36121,7 @@ culture.ru##.styles_CookieNotify__p_Rn1
 coffeemania.ru##.styles__NotificationContainer-sc-1ivwl44-0
 auchan.ru##.styles_acceptCookieAlert__7Tijv
 lada.ru##.styles_container__1obM5
+56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##.styles_container__uVZ0U
 cloud.ru##.styles_cookiePolicy__VPjHs
 1c.ru##.styles_root__Jht0k
 cloud.ru##.styles_root__NF3YF
@@ -37428,7 +37436,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||consent.cookiefirst.com/sites/$script,domain=jafco.co.jp
 @@||consent.truste.com/notice$domain=$domain=fortune.com|hsl.fi|philips-hue.com|proximus.be|tmz.com|weather.com
 @@||consentcdn.cookiebot.com/consentconfig/$xmlhttprequest,domain=asket.com
-@@||consentmanager.mgr.consensu.org/delivery/$stylesheet,xmlhttprequest,domain=sourceforge.net
 @@||consentmanager.net^$script,subdocument,domain=abendblatt.de|bauhaus.se|bike-magazin.de|bluray-disc.de|cyberport.at|cyberport.de|dailybuzz.nl|donaukurier.de|dw.com|eat.de|empfohlen.de|eventim.ro|lippu.fi|mediaite.com|morgenpost.de|nius.de|nwzonline.de|play3.de|racingnews365.com|spar.hu|teslamag.de|test.de|testerup.com|vaterland.li|vijesti.hrt.hr|vkmag.com|watson.ch|webfail.com|winfuture.de
 @@||consilium.europa.eu/assets/chunk/cookie-banner.js$~third-party
 @@||cookie-consent.ingatlancdn.com^$script,domain=immobilienungarn.net|ingatlan.com|realestatehungary.hu
@@ -37577,11 +37584,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||privacyportal-uk-cdn.onetrust.com^$domain=huel.com
 @@||product.minebeamitsumi.com/assets/scripts/modules/cookieBanner.js$~third-party
 @@||purpleair.com/js/gdpr-cookie-consent-popup-plugin/$~third-party
-@@||quantcast.mgr.consensu.org/cmp.js$script,domain=cyclingnews.com|express.co.uk|independent.co.uk|ladbible.com
-@@||quantcast.mgr.consensu.org/GVL-v2/$domain=adnkronos.com|bsshotel.it|centrometeoitaliano.it|comingsoon.it|express.co.uk|fantacalcio.it|fly4free.com|gianlucadimarzio.com|ilbianconero.com|independent.co.uk|livetennis.it|money.it|skoften.net|vi.nl|wackojaco.com
-@@||quantcast.mgr.consensu.org/tcfv2/$domain=adnkronos.com|centrometeoitaliano.it|comingsoon.it|express.co.uk|fantacalcio.it|fly4free.com|gianlucadimarzio.com|ilbianconero.com|independent.co.uk|livetennis.it|money.it|skoften.net|vi.nl|wackojaco.com
-@@||quantcast.mgr.consensu.org^*/choice.js$domain=centrometeoitaliano.it|cerebriti.com|comingsoon.it|cyclingnews.com|express.co.uk|fantacalcio.it|fly4free.com|gianlucadimarzio.com|gingergeneration.it|ilbianconero.com|kueez.com|livetennis.it|money.it|player.livespotting.com|skoften.net|space.com|tviplayer.iol.pt|vi.nl|wackojaco.com
-@@||quantcast.mgr.consensu.org^*/cmp2.js$script,domain=bikeperfect.com|centrometeoitaliano.it|cerebriti.com|cnews.fr|comingsoon.it|cyclingnews.com|dailyrecord.co.uk|digitalcameraworld.com|einthusan.tv|express.co.uk|f1aldia.com|fantacalcio.it|fly4free.com|gamesradar.com|gianlucadimarzio.com|guitarplayer.com|ilbianconero.com|independent.co.uk|indy100.com|kueez.com|ladbible.com|laptopmag.com|livescience.com|livetennis.it|livingetc.com|mirror.co.uk|musicradar.com|nfl.com|pcgamer.com|player.livespotting.com|porconocer.com|protothema.gr|realhomes.com|researchgate.net|skoften.net|space.com|t3.com|techradar.com|tomsguide.com|tomshardware.com|tumblr.com|vi.nl|wackojaco.com|whathifi.com|whattowatch.com
 @@||reseau.ovation.ca/_scripts/cookie-banner.js
 @@||retrogames.cc/js/cookieconsent.min.js$~third-party
 @@||rgu.ac.uk/media/mod_cookieconsent/js/cookieconsent.js$~third-party
@@ -37600,7 +37602,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||shop.bora-sauna.de/components/cookieconsent2/build/cookieconsent.min.js
 @@||sloways.eu/*/cookie-consent$script,~third-party
 @@||sonnenverlauf.de/scripts/cookieconsent.min.js$~third-party
-@@||sourcepoint.mgr.consensu.org^$domain=t3n.de
 @@||sourcepointcmp.bloomberg.*/mms/get_site_data?$domain=bloomberg.co.jp|bloomberg.com
 @@||spacecentre.co.uk^*/uk-cookie-consent-js
 @@||spidgateway.regione.campania.it/staticResources/scripts/cookieconsent.min.js$~third-party
@@ -37759,7 +37760,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||ukc2.com/assets/bootstrap/js/cookie_consent.min.js$script,domain=ukclimbing.com
 @@||usercentrics.eu^$script,subdocument,xmlhttprequest,domain=alternate.de|andrewgriffith.cpa|atv.at|bayer04.de|bsr.de|cambio-carsharing.de|casino.psk.hr|dfbplay.tv|douglas.de|dr-beckmann.com|falke.com|festool.at|festool.be|festool.bg|festool.ch|festool.cn|festool.co.kr|festool.co.uk|festool.co.za|festool.com|festool.cz|festool.de|festool.dk|festool.es|festool.fi|festool.fr|festool.hu|festool.ie|festool.it|festool.lt|festool.nl|festool.no|festool.pl|festool.pt|festool.ro|festool.ru|festool.se|festool.sk|festool.ua|festoolcanada.com|festoolusa.com|flaschenpost.de|hamburg-business.com|highsnobiety.com|hornbach.nl|hypofriend.de|immowelt.de|joyn.at|joyn.de|kicker.de|mbusa.com|meubelo.nl|meubles.fr|moebel.de|moebel24.at|moebel24.ch|morenutrition.de|oeamtc.at|paketshop.myhermes.de|personio.com|poco.de|post.ch|postbank.de|prosieben.at|puls4.com|radiobob.de|ran.de|rts.ch|s-pankki.fi|salzburg.info|sat1.at|schlager.radio|sportdeutschland.tv|srf.ch|verivox.de|wetter.com|zalando.*
 @@||velostreet.com/vendor/orestbida/cookieconsent/dist/cookieconsent.umd.js$~third-party
-@@||vendorlist.consensu.org/vendorlist.json$xmlhttprequest,domain=telegraph.co.uk|tf1.fr
 @@||vesmir.cz/components/eu_cookie/$script
 @@||vrtranspoint.fi/static/studio/pub/SYSTEM/v2/branches/master/js/cookie-consent.min.js$script
 @@||vulcangas.com^*/cookie-notice/$script
