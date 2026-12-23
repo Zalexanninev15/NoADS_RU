@@ -1,5 +1,5 @@
 {
-  "timeStamp": 1797929451989,
+  "timeStamp": 1798016770174,
   "version": "1.78.0",
   "userSettings": {
     "advancedUserEnabled": true,
@@ -7,31 +7,33 @@
     "uiAccentCustom": true,
     "uiAccentCustom0": "#57e389",
     "uiTheme": "dark",
+<<<<<<< Updated upstream
     "externalLists": "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended_plus.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_rws.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop_killer.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/faust.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube.txt\n\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube_beta.txt",
     "importedLists": [  
+=======
+    "externalLists": "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended_plus.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_rws.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/faust.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop_killer.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube.txt\nhttps://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube_beta.txt",
+    "importedLists": [
+>>>>>>> Stashed changes
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list.txt",
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended.txt",
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended_plus.txt",
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_rws.txt",
+      "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/faust.txt",
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop.txt",
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop_killer.txt",
       "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube.txt",
-      "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube_beta.txt",
-      "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/faust.txt"
+      "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube_beta.txt"
     ],
-    "popupPanelSections": 15,
-    "suspendUntilListsAreLoaded": true
+    "popupPanelSections": 15
   },
   "selectedFilterLists": [
     "user-filters",
     "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/ads_list_extended.txt",
-    "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube.txt",
-    "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/stop_ai_slop.txt",
-    "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/faust.txt"
+    "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/faust.txt",
+    "https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/main/filters/youtube.txt"
   ],
   "hiddenSettings": {
     "autoUpdateDelayAfterLaunch": 80,
-    "autoUpdatePeriod": 1,
     "consoleLogLevel": "info",
     "popupFontSize": "13px",
     "popupPanelOrientation": "landscape",
@@ -47,5 +49,8 @@
   ],
   "dynamicFilteringString": "behind-the-scene * * noop\nbehind-the-scene * inline-script noop\nbehind-the-scene * 1p-script noop\nbehind-the-scene * 3p-script noop\nbehind-the-scene * 3p-frame noop\nbehind-the-scene * image noop\nbehind-the-scene * 3p noop",
   "urlFilteringString": "",
-  "hostnameSwitchesString": "no-large-media: behind-the-scene false\nno-csp-reports: * true\nno-strict-blocking: dash.cloudflare.com true"
+  "hostnameSwitchesString": "no-large-media: behind-the-scene false\nno-csp-reports: * true",
+  "userFilters": [
+    ""
+  ]
 }

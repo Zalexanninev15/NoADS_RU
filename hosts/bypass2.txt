@@ -1,16 +1,14 @@
-# Total hosts: 1151
-# Last modified: 16 декабря 2026 года
+# Total hosts: 1108
+# Last modified: 23 декабря 2026 года
 193.233.112.67 37signals.com
 159.194.200.33 a-api.anthropic.com
 193.233.112.67 a-cdn.anthropic.com
 193.233.112.88 a-lemmy.fmhy.net
-3.164.206.34 a-v2.sndcdn.com
 217.60.179.6 a.claude.ai
 193.233.112.68 aave.com
 159.194.200.33 ab.chatgpt.com
 193.233.112.68 access.broadcom.com
 193.233.112.67 account.jetbrains.com
-94.131.119.85 accounts.autodesk.com
 159.194.200.33 accounts.chaos.com
 193.233.112.67 accounts.scdn.co
 193.233.112.88 accounts.spotify.com
@@ -40,14 +38,11 @@
 193.233.112.88 amd.com
 193.233.112.88 analog.com
 193.233.112.67 android.chat.openai.com
-172.67.190.231 android.clients.google.com
-172.67.192.246 anilib.me
 159.194.200.33 anthropic.com
 193.233.112.88 antigravity-pa.googleapis.com
 193.233.112.88 antigravity-unleash.goog
 193.233.112.88 antigravity.google
 159.194.200.33 antigravity.googleapis.com
-138.201.204.218 ap-gew1.spotify.com
 193.233.112.67 api-free.deepl.com
 217.60.179.6 api-global.squareup.com
 193.233.112.67 api-partner.spotify.com
@@ -67,7 +62,7 @@
 193.233.112.68 api.groq.com
 159.194.200.33 api.home-connect.com
 193.233.112.88 api.imgur.com
-204.12.192.222 api.individual.githubcopilot.com
+217.60.179.6 api.individual.githubcopilot.com
 193.233.112.68 api.jetbrains.ai
 193.233.112.67 api.manus.im
 193.233.112.88 api.openai.com
@@ -96,7 +91,6 @@
 193.233.112.67 appcatalyst.pa.googleapis.com
 159.194.200.33 apply.naukri.com
 193.233.112.88 applyintegration.naukri.com
-204.12.192.222 appresolve.spotify.com
 193.233.112.88 arabicstatic.naukimg.com
 193.233.112.68 arduino.cc
 193.233.112.67 arkoselabs.com
@@ -138,7 +132,7 @@
 193.233.112.68 avast.com
 193.233.112.68 avast.ru
 159.194.200.33 aybest.xyz
-157.240.245.174 b.i.instagram.com
+57.144.248.34 b.i.instagram.com
 159.194.200.33 backend.deepl.com
 193.233.112.67 badoo.app
 193.233.112.68 badoo.com
@@ -178,7 +172,6 @@
 159.194.200.33 cat.fmhy.net
 193.233.112.67 ccs-service.naukri.com
 159.194.200.33 cdn-1.strava.com
-134.0.118.88 cdn.auth0.com
 162.159.135.232 cdn.discordapp.com
 2.27.118.34 cdn.id.supercell.com
 159.194.200.33 cdn.oaistatic.com
@@ -209,12 +202,6 @@
 193.233.112.88 clearance.deepl.com
 193.233.112.68 clickup.com
 193.233.112.67 client-api.linear.app
-172.67.190.231 clients1.google.com
-172.67.190.231 clients2.google.com
-172.67.190.231 clients3.google.com
-172.67.190.231 clients4.google.com
-172.67.190.231 clients5.google.com
-172.67.190.231 clients6.google.com
 193.233.112.88 cm.naukri.com
 193.233.112.88 cms-images.mmst.eu
 193.233.112.88 codeium.com
@@ -225,9 +212,6 @@
 193.233.112.68 communityhub.strava.com
 193.233.112.68 companies.naukri.com
 193.233.112.68 company.naukri.com
-172.67.190.231 connectivitycheck.android.com
-172.67.190.231 connectivitycheck.google.com
-172.67.190.231 connectivitycheck.gstatic.com
 193.233.112.68 consent.badoo.com
 159.194.200.33 consent.trustarc.com
 193.233.112.67 console.anthropic.com
@@ -330,10 +314,8 @@
 193.233.112.68 evs.blue.mongodb.co
 193.233.112.68 experimentation-grpc.deepl.com
 159.194.200.33 experimentation.deepl.com
-31.13.72.12 external-hel3-1.xx.fbcdn.net
 193.233.112.88 eyyo.xyz
 193.233.112.68 f00.esfr.pl
-31.13.72.36 facebook.com
 193.233.112.67 feeds.naukri.com
 159.194.200.33 fflms.naukri.com
 159.194.200.33 files-s2pb.pbsync.com
@@ -397,7 +379,6 @@
 193.233.112.68 hiring.naukri.com
 193.233.112.68 home.deepl.com
 193.233.112.67 hs.deepl.com
-2.22.31.233 hulu.com
 159.194.200.33 hume.ai
 193.233.112.88 i.dell.com
 193.233.112.68 i.fmhy.net
@@ -418,7 +399,7 @@
 193.233.112.67 inference.codeium.com
 193.233.112.68 insights.naukri.com
 193.233.112.68 insightsapi.naukri.com
-157.240.225.174 instagram.com
+57.144.248.34 instagram.com
 159.194.200.33 intel.com
 159.194.200.33 intel.de
 193.233.112.67 intel.se
@@ -462,7 +443,6 @@
 217.60.179.6 listen.tidal.com
 159.194.200.33 lms.naukri.com
 193.233.112.88 login-wall.deepl.com
-50.7.87.84 login.app.spotify.com
 193.233.112.67 login.naukri.com
 193.233.112.67 login.recruit.naukri.com
 217.60.179.6 login.tidal.com
@@ -482,7 +462,6 @@
 193.233.112.67 madmapper.com
 159.194.200.33 maestrorecruiter.naukri.com
 193.233.112.67 mail.naukri.com
-3.66.189.153 mail.proton.me
 193.233.112.68 mailersystem.naukri.com
 159.194.200.33 mailtracking.naukri.com
 159.194.200.33 make.com
@@ -537,7 +516,6 @@
 193.233.112.88 ndi.tv
 193.233.112.67 ndi.video
 159.194.200.33 netapp.com
-158.255.0.189 netflix.com
 193.233.112.88 nexus.dell.com
 193.233.112.67 ngc.nvidia.com
 193.233.112.68 nimg.naukri.com
@@ -590,7 +568,6 @@
 159.194.200.33 opal.google
 193.233.112.67 opal.google.com
 193.233.112.67 opal.withgoogle.com
-204.12.192.222 open-exp.spotifycdn.com
 193.233.112.88 open.spotify.com
 159.194.200.33 openai.com
 159.194.200.33 opencode.ai
@@ -634,9 +611,8 @@
 193.233.112.88 profile.broadcom.com
 193.233.112.88 promo.strava.com
 159.194.200.33 promods.net
-3.66.189.153 protonmail.com
 159.194.200.33 prowlarr.servarr.com
-204.12.192.222 proxy.individual.githubcopilot.com
+217.60.179.6 proxy.individual.githubcopilot.com
 193.233.112.88 pt.naukri.com
 193.233.112.88 public.linear.app
 159.194.200.33 pubnubapi.com
@@ -676,7 +652,6 @@
 193.233.112.67 rmsmail.naukri.com
 159.194.200.33 robinfrontend-pa.googleapis.com
 159.194.200.33 romsgames.net
-104.21.32.39 rutracker.org
 193.233.112.68 s-cdn.anthropic.com
 193.233.112.68 s.deepl.com
 193.233.112.67 s.last.fm
@@ -684,9 +659,6 @@
 193.233.112.68 saa.last.fm
 193.233.112.67 scdn.co
 193.233.112.68 scim.strava.com
-157.240.224.63 scontent-hel3-1.cdninstagram.com
-31.13.72.12 scontent-hel3-1.xx.fbcdn.net
-157.240.224.63 scontent.cdninstagram.com
 193.233.112.67 scribd.com
 193.233.112.88 scribdassets.com
 193.233.112.68 sdmntpritalynorth.oaiusercontent.com
@@ -696,7 +668,6 @@
 193.233.112.88 se.com
 193.233.112.67 searx.fmhy.net
 193.233.112.68 secure.last.fm
-18.165.140.56 secure.sndcdn.com
 2.27.118.34 security.id.supercell.com
 193.233.112.68 securitytrails.com
 193.233.112.68 server.codeium.com
@@ -716,13 +687,10 @@
 159.194.200.33 slack.com
 159.194.200.33 slackb.com
 193.233.112.88 smtp.naukri.com
-204.12.192.222 sora.chatgpt.com
-204.12.192.222 sora.com
-18.238.243.27 soundcloud.com
+217.60.179.6 sora.chatgpt.com
 159.194.200.33 spclient.wg.spotify.com
 193.233.112.88 spotify.com
 159.194.200.33 spotify.dev
-204.12.192.222 spotifycdn.com
 159.194.200.33 squareup.com
 193.233.112.88 ssooauth.chaos.com
 159.194.200.33 staging.assessment.nc.naukri.com
@@ -732,14 +700,11 @@
 159.194.200.33 staging.strava.com
 193.233.112.88 static-assets-1.truthsocial.com
 193.233.112.68 static.canva.com
-31.13.72.53 static.cdninstagram.com
 159.194.200.33 static.deepl.com
 193.233.112.67 static.linear.app
 193.233.112.88 static.naukimg.com
 159.194.200.33 static.naukri.com
-104.21.50.150 static.rutracker.cc
 193.233.112.88 static.staging.assessment.nc.naukri.com
-31.13.72.12 static.xx.fbcdn.net
 193.233.112.68 stats.fmhy.net
 193.233.112.68 statsig.anthropic.com
 193.233.112.88 status.anthropic.com
@@ -760,7 +725,6 @@
 193.233.112.88 stream.naukri.com
 193.233.112.88 streamgenai.naukri.com
 193.233.112.68 streams.bestbuy.com
-13.224.222.71 style.sndcdn.com
 193.233.112.67 sub.whoogle.fmhy.net
 193.233.112.88 suggest-staging.naukri.com
 159.194.200.33 suggest.naukimg.com
@@ -793,7 +757,6 @@
 185.31.40.18 test.dns.malw.link
 193.233.112.88 test.tuta.com
 149.154.167.220 tg.dev
-157.240.224.63 threads.com
 193.233.112.68 ti.com
 159.194.200.33 tiles.strava.com
 159.194.200.33 titlestorage.xboxlive.com
@@ -819,7 +782,6 @@
 193.233.112.67 us-eu.gcpp.cursor.sh
 193.233.112.67 us-only.gcpp.cursor.sh
 159.194.200.33 us.openrouter.ai
-134.0.118.88 us.posthog.com
 193.233.112.88 users.wix.com
 193.233.112.88 usher.ttvnw.net
 149.154.167.220 venus-1.web.telegram.org
@@ -977,7 +939,6 @@
 193.233.112.88 www.euro.com.pl
 193.233.112.67 www.evike.com
 193.233.112.68 www.eyyo.xyz
-31.13.72.36 www.facebook.com
 193.233.112.67 www.flow.google
 159.194.200.33 www.flow.google.com
 159.194.200.33 www.flowmusic.app
@@ -995,12 +956,11 @@
 193.233.112.88 www.grok.com
 193.233.112.88 www.guidedhacking.com
 159.194.200.33 www.guilded.gg
-2.19.183.66 www.hulu.com
 193.233.112.68 www.hume.ai
 193.233.112.67 www.ikea.com
 193.233.112.67 www.inceptionlabs.ai
 159.194.200.33 www.indeed.com
-157.240.225.174 www.instagram.com
+57.144.248.34 www.instagram.com
 193.233.112.68 www.intel.com
 193.233.112.67 www.intel.de
 159.194.200.33 www.intel.se
@@ -1047,7 +1007,6 @@
 193.233.112.68 www.ndi.tv
 193.233.112.88 www.ndi.video
 193.233.112.67 www.netapp.com
-158.255.0.189 www.netflix.com
 159.194.200.33 www.notebook.google
 159.194.200.33 www.notion.com
 193.233.112.68 www.notion.so
@@ -1099,9 +1058,8 @@
 193.233.112.67 www.superpharm.eu
 193.233.112.68 www.superpharm.pl
 193.233.112.67 www.tableau.com
-157.240.224.63 www.threads.com
 193.233.112.88 www.ti.com
-204.12.192.222 www.tiktok.com
+217.60.179.6 www.tiktok.com
 193.233.112.67 www.tokenharbor.ai
 159.194.200.33 www.tria.ge
 159.194.200.33 www.trimble.com
@@ -1139,12 +1097,11 @@
 193.233.112.68 xgpuweb.gssv-play-prod.xboxlive.com
 193.233.112.67 xgpuwebf2p.gssv-play-prod.xboxlive.com
 159.194.200.33 xiaomi.eu
-204.12.192.222 xpui.app.spotify.com
 193.233.112.67 xsts.auth.xboxlive.com
 159.194.200.33 yahoo.naukri.com
 193.233.112.67 yeggi.com
 193.233.112.68 yupp.ai
-157.240.245.174 z-p42-chat-e2ee-ig.facebook.com
+57.144.248.34 z-p42-chat-e2ee-ig.facebook.com
 193.233.112.67 zapier-deployment.com
 193.233.112.67 zapier.com
 149.154.167.220 zws2-1.web.telegram.org
